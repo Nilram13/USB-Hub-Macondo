@@ -4,6 +4,8 @@ USB-Hub-Macondo is a USB hub with one USB-C uplink and two USB-C and two USB-A d
 
 ![USB-Hub-Macondo 3D Render](resources/images_README/screenshot_8.png)
 
+I've done this project, because it's hard to find a small, portable USB-Hub and wanted to try making a PCB. I've built it using EasyEDA Pro and it's getting fabricated by JLCPCB.
+
 ---
 
 ### Highlights:
@@ -18,29 +20,29 @@ USB-Hub-Macondo is a USB hub with one USB-C uplink and two USB-C and two USB-A d
 
 ### Overview:
 
-A USB hub is a device to make multiple USB ports out of one. This hub just uses one of your USB-C ports, but you're getting four ports (3 additional ones) out of the hub.  
-The hub uses USB 2.0.
+A USB Hub is making multiple USB-Ports out of one. So it just cost you a single USB-Port and in case of mine, you get four (two USB-A and two USB-C ports).
 
 ---
 
 ### Price:
 
-With fast shipping to Germany from JLCPCB, 5 boards (soldered) cost about $45.
+With shipping to Germany, the five boards (soldered) cost about $45.
+You can finde the exact cots in the BOM.csv.
 
 ---
 
 ### Resources:
 
-You can find all the relevant files in the [`resources/`](./resources) folder, including:
+You can find all the relevant files in the resources folder, including:
 
-* 📄 [Schematic (PDF)](resources/schematic.pdf)
-* 🖨️ [PCB Layout (PDF)](resources/PCB.pdf)
-* 📦 [Gerber Fabrication Files (ZIP)](resources/Gerber_files.zip)
-* 🧊 [3D Model (STEP)](resources/3D_modell.step)
-* 📊 [Bill of Materials (BOM)](resources/BOM.csv)
-* 🤖 [Pick and Place CSV](resources/PickAndPlace.csv)
-* 💻 [EasyEDA Pro Project Source](resources/project.epro2)
-* 🖥️ [PCB Schematic](resources/dxf_pcb_schematic.zip)
+* [Schematic (PDF)](resources/schematic.pdf)
+* [PCB Layout (PDF)](resources/PCB.pdf)
+* [Gerber Fabrication Files (ZIP)](resources/Gerber_files.zip)
+* [3D Model (STEP)](resources/3D_modell.step)
+* [Bill of Materials (BOM)](resources/BOM.csv)
+* [Pick and Place CSV](resources/PickAndPlace.csv)
+* [EasyEDA Pro Project Source](resources/project.epro2)
+* [PCB Schematic](resources/dxf_pcb_schematic.zip)
 
 ---
 
