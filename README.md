@@ -26,7 +26,7 @@ A USB Hub is making multiple USB-Ports out of one. So it just cost you a single 
 
 ### Price:
 
-With shipping to Germany, the five boards (soldered) cost about $45.
+With shipping to Germany, the five boards (soldered) cost about $35.
 You can finde the exact cots in the BOM.csv.
 
 ---
